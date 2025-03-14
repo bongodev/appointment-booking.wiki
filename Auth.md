@@ -1,0 +1,13 @@
+
+![image](https://github.com/user-attachments/assets/28fea0bc-57de-4416-8b68-48b48bb85a93)
+
+
+- [ ] Registration/Signup
+  - [ ] Signup page
+  - [ ] Signup endpoint
+- [ ] Login/Signin
+  - [ ] Login Page
+  - [ ] Login endpoint
+  - [ ] Token authentication middleware
+
+
