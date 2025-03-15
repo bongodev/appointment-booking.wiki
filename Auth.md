@@ -3,8 +3,10 @@
 
 
 - [ ] Registration/Signup
-  - [ ] Signup page
+  - [x] Signup page
+  - [ ] Honeypot to prevent bot attack 
   - [ ] Signup endpoint
+  - [ ] Rate limit signup endpoint
 - [ ] Login/Signin
   - [ ] Login Page
   - [ ] Login endpoint
